@@ -1,0 +1,43 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #041d36;
+  color: #eaf9ff;
+}
+
+.layout {
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0.4rem 0;
+}
+
+.instructions,
+.tip {
+  margin: 0;
+  text-align: center;
+  max-width: 1000px;
+}
+
+canvas {
+  width: min(1200px, 95vw);
+  height: auto;
+  border: 3px solid #9ce4ff;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 180, 255, 0.35);
+  background: #0a72c7;
+}
+
+code {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 0.1rem 0.3rem;
+  border-radius: 6px;
+}
