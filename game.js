@@ -115,6 +115,13 @@ function dist(a, b) {
 
 function loseLife() {
   if (game.diver.immunity > 0) return;
+
+  if (game.diver.carrying) {
+    game.diver.carrying.collected = false;
+    game.diver.carrying.x = game.diver.x;
+    game.diver.carrying.y = game.diver.y;
+  }
+
   game.lives -= 1;
   game.diver.immunity = 90;
   game.diver.x = W / 2;
